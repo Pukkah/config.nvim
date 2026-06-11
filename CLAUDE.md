@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This is an AstroNvim v5 user configuration for Neovim, focused on TypeScript/React development with TailwindCSS, GitHub Copilot, and Lua support. It uses **lazy.nvim** for plugin management.
+This is an AstroNvim v6 user configuration for Neovim (requires Neovim 0.11+), focused on TypeScript/React development with TailwindCSS, GitHub Copilot, and Lua support. It uses **lazy.nvim** for plugin management, **blink.cmp** for completion, and Neovim's native **vim.lsp.config** API (mason-lspconfig v2).
 
 ## Architecture
 
@@ -18,7 +18,9 @@ This is an AstroNvim v5 user configuration for Neovim, focused on TypeScript/Rea
 - `user.lua` — Custom plugins (gruvbox-baby theme, next-intl.nvim, snacks dashboard)
 - `community.lua` — AstroCommunity packs (lua, json, markdown, typescript, tailwindcss, copilot)
 
-**Disabled templates:** `treesitter.lua` and `none-ls.lua` are guarded with `if true then return {} end`. Remove the guard line to activate.
+**Treesitter:** Configured via AstroCore's `treesitter` module in `treesitter.lua` (targets the `AstroNvim/astrocore` spec) — `nvim-treesitter` is now just a parser-download utility. Parsers auto-install; language packs bring their own.
+
+**Disabled template:** `none-ls.lua` is guarded with `if true then return {} end`. Remove the guard line to activate.
 
 ## Conventions
 
