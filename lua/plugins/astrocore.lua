@@ -43,6 +43,7 @@ return {
         spelloptions = "camel",
         colorcolumn = "120",
         signcolumn = "yes", -- sets vim.opt.signcolumn to yes
+        foldcolumn = "0", -- hide the fold column
         wrap = false, -- sets vim.opt.wrap
         scrolloff = 8, -- sets vim.opt.scrolloff
       },

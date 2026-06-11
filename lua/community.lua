@@ -14,6 +14,6 @@ return {
 
   { "vuki656/package-info.nvim", opts = {
     hide_up_to_date = true,
-    packge_manager = "npm",
+    package_manager = "npm",
   } },
 }
