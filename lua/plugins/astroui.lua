@@ -26,6 +26,8 @@ return {
           NeoTreeFloatBorder = { fg = c.milk, bg = c.background_dark },
           NeoTreeFloatTitle = { fg = c.background_dark, bg = c.milk },
           NeoTreeFloatNormal = { fg = c.foreground, bg = c.background_dark },
+          -- Snacks
+          SnacksDashboardHeader = { fg = c.soft_yellow },
           -- TypeScript
           ["@tag.attribute.tsx"] = { fg = c.bright_yellow, italic = true },
           ["@tag.builtin.tsx"] = { link = "@tag" },
