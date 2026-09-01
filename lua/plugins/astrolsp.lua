@@ -50,6 +50,14 @@ return {
           less = { lint = { unknownAtRules = "ignore" } },
         },
       },
+      tailwindcss = {
+        settings = {
+          tailwindCSS = {
+            classAttributes = { "class", "className", ".*ClassName", ".*Style(s?)" },
+            classFunctions = { "clsx", "cva", "cx", "cn", "tw", "twJoin", "twMerge" },
+          },
+        },
+      },
     },
     -- customize how language servers are attached
     handlers = {
